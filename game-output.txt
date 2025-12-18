@@ -1,0 +1,26 @@
+[34m?[39m [1mMain Menu[22m
+[36m❯ Start Game[39m
+  See Stats
+  Reset Stats
+  Quit
+
+[1m↑↓[22m [2mnavigate[22m[2m • [22m[1m⏎[22m [2mselect[22m[?25l[23G[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G[34m?[39m [1mMain Menu[22m
+  Start Game
+[36m❯ See Stats[39m
+  Reset Stats
+  Quit
+
+[1m↑↓[22m [2mnavigate[22m[2m • [22m[1m⏎[22m [2mselect[22m[?25l[23G[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G[34m?[39m [1mMain Menu[22m
+  Start Game
+  See Stats
+[36m❯ Reset Stats[39m
+  Quit
+
+[1m↑↓[22m [2mnavigate[22m[2m • [22m[1m⏎[22m [2mselect[22m[?25l[23G[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G[34m?[39m [1mMain Menu[22m
+  Start Game
+  See Stats
+  Reset Stats
+[36m❯ Quit[39m
+
+[1m↑↓[22m [2mnavigate[22m[2m • [22m[1m⏎[22m [2mselect[22m[?25l[23G[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G[32m✔[39m [1mMain Menu[22m [36mQuit[39m[17G
+[?25hGoodbye!

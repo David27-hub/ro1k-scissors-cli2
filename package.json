@@ -1,9 +1,10 @@
 {
   "name": "ro1k-scissor-cli",
   "version": "1.0.0",
+  "type": "module",
   "main": "index.js",
   "bin": {
-    "ro1k-scissor": "./bin/index.js"
+    "ro1k-scissors": "./bin/index.js"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -11,7 +12,6 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "@inquirer/prompts": "^7.5.1",
     "chalk": "^4.1.2",
